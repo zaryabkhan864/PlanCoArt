@@ -4,3 +4,6 @@ node_modules/*
 
 images/*
 !images/.gitkeep
+backend/config/config.env
+*.env
+!*.env.example
